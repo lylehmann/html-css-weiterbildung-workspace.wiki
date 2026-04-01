@@ -1,4 +1,4 @@
-# Module 1: HTML Fundamentals
+# Block vs Inline Elements
 
 In HTML, most elements are categorized as either **block-level** or **inline-level**. Understanding this distinction is key to creating proper layouts.
 
@@ -32,23 +32,3 @@ Inline elements are the counterpart to block-level elements. They are used for s
 2. **Apply block elements**: Add a new `<div>` above one of the paragraphs.
 3. **Apply inline elements**: Wrap one word in a `<span>` tag.
 4. **Inspect**: Use the **Browser DevTools** (F12) to see how the elements behave differently on the screen.
-
----
-
-## 📝 Collecting Input with Forms
-Forms are how users interact with a website.
-
-### Common Form Attributes
-- `<input type="text">`: Standard single-line input.
-- `<input type="email">`: Input that validates for an email format.
-- `<input type="number">`: Input that only accepts numbers.
-- `<textarea>`: Multi-line text block.
-- `<select>` & `<option>`: Dropdown menus.
-
----
-## 🚀 Try It Yourself
-*Practice building a real-world form.*
-
-1. **Find the exercise**: Navigate to `exercises/task-d1/contact-form.html` in your repository.
-2. **Build it**: Use `label`, `input` (text, email), and `textarea` to build a functioning contact form.
-3. **Advanced practice**: Open `exercises/task-d1/sport-selection-form.html` to practice with `fieldset` and `select`.

@@ -24,4 +24,4 @@
 ---
 
 ## 🐿️ Final Project
-- **[Squirrel-Wiki Project](https://github.com/lylehmann/eichhoernchen-wiki-projektarbeit)**
+- **[Squirrel-Wiki Project](https://github.com/lukas-crafts/eichhoernchen-wiki-projektarbeit)**
